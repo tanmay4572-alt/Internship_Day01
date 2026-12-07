@@ -32,4 +32,4 @@ Demonstrate the program using a changed input.
 7. Time Spent
 Total hours: [Enter actual hours]
 8. Git Commit
-Commit hash: Pending
+Commit hash: f575aa97c2ccb4c2d5186a716a459cdce7ab308e
