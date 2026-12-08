@@ -41,7 +41,7 @@ All five queries executed successfully:
 
 ## Git
 
-- Commit hash: Add after committing
+- Commit hash: a07a4ab
 - Branch: master
 
 ## Time spent
