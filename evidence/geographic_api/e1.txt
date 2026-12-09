@@ -1,0 +1,36 @@
+GEOGRAPHIC API DISCOVERY – EVIDENCE
+
+Project: Day02
+Task: Geographic API Discovery
+Technology: Python, Requests, OpenStreetMap (OSM), Overpass API
+
+Evidence folder:
+D:\Day02\evidence\geographic_api
+
+FILES INCLUDED:
+01_project_structure.png
+02_pune_fixture.png
+03_goa_fixture.png
+04_test_results.png
+05_demo_results.png
+
+TASK REQUIREMENTS:
+1. Learn Python Requests.
+2. Understand query parameters, JSON responses, timeouts, and raise_for_status().
+3. Understand the Overpass API and OpenStreetMap tags.
+4. Use city-specific bounding boxes for Pune and Goa.
+5. Map categories to OpenStreetMap tags.
+6. Limit returned records to the requested limit.
+7. Handle HTTP 429 and 5xx errors with controlled retry.
+8. Do not create fake records when an API request fails.
+9. Use fixture data for the demonstration.
+10. Include source IDs and OpenStreetMap attribution.
+
+IMPORTANT:
+The Pune and Goa fixture records are sample demonstration data. They are not verified live OpenStreetMap locations.
+
+OpenStreetMap attribution:
+© OpenStreetMap contributors
+
+OpenStreetMap copyright and licence:
+https://www.openstreetmap.org/copyright

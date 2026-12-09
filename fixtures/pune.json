@@ -1,0 +1,29 @@
+
+{
+  "city": "Pune",
+  "source": "fixture",
+  "attribution": "Sample test data; not real OSM records",
+  "records": [
+    {
+      "id": "fixture-pune-001",
+      "name": "Sample Pune Hospital",
+      "category": "hospital",
+      "lat": 18.5204,
+      "lon": 73.8567
+    },
+    {
+      "id": "fixture-pune-002",
+      "name": "Sample Pune Park",
+      "category": "park",
+      "lat": 18.5300,
+      "lon": 73.8500
+    },
+    {
+      "id": "fixture-pune-003",
+      "name": "Sample Pune Restaurant",
+      "category": "restaurant",
+      "lat": 18.5100,
+      "lon": 73.8600
+    }
+  ]
+}

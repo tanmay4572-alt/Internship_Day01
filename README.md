@@ -97,11 +97,11 @@ This confirms that one business can have multiple observations.
 
 ## Python Integration
 
-The `app.py` file connects Python to PostgreSQL using the Psycopg library.
+The `app.py` file connects to PostgreSQL with Psycopg and looks up businesses by city. It prompts for a city and the PostgreSQL password, then prints each match with its business ID, name, city, industry, and website, ordered by business ID. The password is requested without displaying it.
 
-It uses a parameterized SQL query to retrieve business information.
+The connection uses `127.0.0.1:5432`, database `day02_db`, and user `postgres`. These settings are currently defined in `app.py`.
 
-Parameterized queries separate SQL instructions from input values and help prevent SQL injection.
+The city is passed as a query parameter rather than being inserted into the SQL string.
 
 ## Technologies Used
 
@@ -115,20 +115,21 @@ Parameterized queries separate SQL instructions from input values and help preve
 ## How to Run
 
 1. Create a PostgreSQL database named `day02_db`.
-2. Execute `schema.sql` to create the tables.
-3. Execute `seed.sql` to insert sample data.
-4. Execute the queries in `queries.sql`.
-5. Run the Python application using:
+2. Execute `schema.sql` to create the tables, then `seed.sql` to insert sample data.
+3. Optionally execute the queries in `queries.sql`.
+4. Install Psycopg if required:
+
+```powershell
+python -m pip install "psycopg[binary]"
+```
+
+5. From the project directory, start the application:
 
 ```powershell
 python app.py
 ```
 
-Install Psycopg if required:
-
-```powershell
-python -m pip install "psycopg[binary]"
-```
+Enter a city when prompted, then provide the PostgreSQL password for the `postgres` user. The database server must be running and accessible with the connection settings above.
 
 ## Evidence
 

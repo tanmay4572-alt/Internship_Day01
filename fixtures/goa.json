@@ -1,0 +1,22 @@
+
+{
+  "city": "Goa",
+  "source": "fixture",
+  "attribution": "Sample test data; not real OSM records",
+  "records": [
+    {
+      "id": "fixture-goa-001",
+      "name": "Sample Goa Hospital",
+      "category": "hospital",
+      "lat": 15.4900,
+      "lon": 73.8200
+    },
+    {
+      "id": "fixture-goa-002",
+      "name": "Sample Goa Park",
+      "category": "park",
+      "lat": 15.5000,
+      "lon": 73.8300
+    }
+  ]
+}
